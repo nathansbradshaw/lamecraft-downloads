@@ -1,12 +1,13 @@
 # Lamecraft downloads
 
-## Current pack
+**[Download Lamecraft for CurseForge](https://github.com/nathansbradshaw/lamecraft-downloads/releases/latest/download/Lamecraft-CurseForge.zip)**
 
-**Lamecraft 1.3.0** runs on **Minecraft Java Edition 1.21.1** with **NeoForge 21.1.233**.
+## Install or update
 
-- [Current mod versions](mod-versions.md) lists the files and links to their official CurseForge project pages.
-- A one-click CurseForge release is in preparation.
+1. Download the ZIP above.
+2. In the [CurseForge app](https://www.curseforge.com/download/app), open **Minecraft**, choose **Import**, then choose the ZIP. CurseForge downloads the mods and creates a new profile.
+3. Launch **Lamecraft**. Add the multiplayer address from your invite.
 
-## Update before joining
+The current pack is **Lamecraft 1.3.0** for **Minecraft Java Edition 1.21.1** with **NeoForge 21.1.233**. If you have single-player worlds in an older profile, keep that profile or back up the worlds before removing it.
 
-Use the pack version shown here. Keep your old launcher instance until you have backed up any single-player worlds you want to keep. Get the multiplayer address from your Lamecraft invite.
+[Release notes](https://github.com/nathansbradshaw/lamecraft-downloads/releases/latest) · [Pinned mod versions](mod-versions.md)
